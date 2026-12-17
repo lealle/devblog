@@ -1,0 +1,26 @@
+name: 작업·장기 과제
+description: 여러 PR에 걸치거나 장기 추적이 필요한 작업. 사소한 단일 수정에는 만들지 않습니다.
+title: ""
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 문제 / 요구사항
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      description: 무엇이 확인되면 닫는지. 병합만으로 닫지 않습니다.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 우선순위
+      options: ["P0 · 지금", "P1 · 이번 작업 묶음", "P2 · 나중에"]
+  - type: textarea
+    id: related
+    attributes:
+      label: 관련 PR · FB-ID · 선행 작업
