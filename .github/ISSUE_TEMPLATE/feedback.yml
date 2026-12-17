@@ -1,0 +1,40 @@
+name: 사용자 피드백 기록
+description: 채팅·리뷰에서 받은 사용자 피드백을 원문 그대로 남기고 여러 PR에서 추적합니다.
+title: "[FB] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        사용자가 실제로 한 말만 **원문 그대로** 적습니다. 격식체·AI식 문장으로 바꾸지 않습니다. 일부만 옮기면 `원문 발췌`라고 표시합니다.
+        토큰·비밀번호·연락처·실명 등 민감정보는 적지 않습니다(`비공개 정보 생략`).
+  - type: textarea
+    id: original
+    attributes:
+      label: 사용자 피드백 · 원문
+      description: 사용자 문장을 그대로 붙여 넣습니다. 앞에 `>` 를 붙여도 됩니다.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: 출처 / 기록자
+      options:
+        - "사용자 채팅 원문 / AI 대리 기록"
+        - "사용자 채팅 원문 / 사용자 직접 기록"
+        - "사용자 채팅 원문 발췌 / AI 대리 기록"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 범위와 완료 조건 (AI/작업자 작성)
+      description: 원문과 구분되는 작업자의 해석입니다. 어떤 상태가 되면 이 Issue를 닫을지 적습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: 관련 PR·커밋
+      description: "예: #12 (FB-001), abc1234"

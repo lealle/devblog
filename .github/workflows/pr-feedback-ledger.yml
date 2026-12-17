@@ -1,0 +1,40 @@
+# pr-feedback-standard v2 · PR 피드백 원장
+# PR 댓글의 FB-ID 기록을 모아 실행 요약에 표로 보여 주고, 원문 댓글의 출처 표기 누락을 실패로 알린다.
+# 사용자 발언을 수정·요약하지 않는다. 자동 댓글은 PR 병합/종료 때 새 댓글 1개만 남긴다.
+name: pr-feedback-ledger
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review, closed]
+  issue_comment:
+    types: [created, edited]
+  pull_request_review:
+    types: [submitted, edited]
+  pull_request_review_comment:
+    types: [created, edited]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: read
+  statuses: write
+
+concurrency:
+  group: pr-feedback-ledger-${{ github.event.pull_request.number || github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    if: ${{ github.event_name != 'issue_comment' || github.event.issue.pull_request }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const ledger = require(`${process.env.GITHUB_WORKSPACE}/.github/scripts/pr_feedback_ledger.cjs`);
+            await ledger.run({ github, context, core });
