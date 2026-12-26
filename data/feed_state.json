@@ -1,79 +1,79 @@
 {
  "https://8thlight.com/insights/feed/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "http://tech.adroll.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "\"4b4ccc57002fe1762ca2a29da8de9de8\"",
   "last_modified": "Fri, 15 Dec 2023 20:54:44 GMT"
  },
  "https://advancedweb.hu/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"6aea4bc6-43085\"",
   "last_modified": "Tue, 03 Nov 2026 21:01:58 GMT"
  },
  "https://medium.com/feed/airbnb-engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/xandr-tech": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://blog.arkency.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"7fdbfe43dbfbcb216266eb8ce65cb2b1-ssl\""
  },
  "http://artsy.github.io/feed": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"6b2d535a-289f0\"",
   "last_modified": "Thu, 24 Dec 2026 17:16:10 GMT"
  },
  "https://blog.asana.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"nkhiqeagc9dupi\""
  },
  "https://www.atlassian.com/blog/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://spin.atomicobject.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "\"4955209b72ff4cbe09de86168fa03537\"",
   "last_modified": "Wed, 23 Dec 2026 21:42:55 GMT"
  },
  "https://auth0.com/blog/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://blog.avenuecode.com/rss.xml": {
   "last_status": 404,
-  "checked_at": "2026-12-25T01:01:21+00:00",
-  "fail_count": 2,
+  "checked_at": "2026-12-26T00:49:53+00:00",
+  "fail_count": 3,
   "etag": "W/\"a0c931de1b1e00ea32f87df56b1ecc56\"",
   "last_modified": "Fri, 02 Oct 2026 06:43:14 GMT"
  },
  "https://aws.amazon.com/blogs/aws/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "last_modified": "Tue, 15 Dec 2026 19:04:09 GMT"
  },
@@ -87,30 +87,30 @@
  },
  "https://medium.com/feed/bumble-tech": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://bandcamptech.wordpress.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
-  "last_modified": "Fri, 07 Aug 2026 12:49:33 GMT"
+  "last_modified": "Sat, 26 Sep 2026 04:12:34 GMT"
  },
  "https://blog.developer.bazaarvoice.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"b731bbdb63d8ed91167629e9aad987f3\"",
   "last_modified": "Tue, 29 Sep 2026 10:23:00 GMT"
  },
  "https://medium.com/feed/bbc-product-technology": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://benchling.engineering/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://www.bigeng.io/rss/": {
@@ -122,131 +122,131 @@
  },
  "https://code.blender.org/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
-  "etag": "\"a13aecaf4eefc7c4d011832597ff7a84\"",
-  "last_modified": "Fri, 25 Dec 2026 01:01:22 GMT"
+  "etag": "\"918ce78dae44c9baf3159d1dde30f26f\"",
+  "last_modified": "Sat, 26 Dec 2026 00:49:55 GMT"
  },
  "http://engineering.brandwatch.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
-  "etag": "W/\"02742fd757dc68640b3f62eed6e826a3\"",
-  "last_modified": "Thu, 24 Dec 2026 00:42:05 GMT"
+  "etag": "W/\"5f86a69d5bde4ace60d3937d44f64c17\"",
+  "last_modified": "Fri, 25 Dec 2026 00:41:27 GMT"
  },
  "https://www.canva.dev/blog/engineering/feed.xml": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"9808ddbc8a4e85e304fb92d862e71ee9\"",
   "last_modified": "Thu, 24 Dec 2026 01:17:32 GMT"
  },
  "https://capgemini.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"6ad1dcda-53d42\"",
   "last_modified": "Fri, 16 Oct 2026 08:14:18 GMT"
  },
  "https://engineering.cerner.com/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"64933b79-16275\"",
   "last_modified": "Wed, 21 Jun 2023 18:03:37 GMT"
  },
  "https://engineering.clever.com/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "\"739c47ac92a7a664b754cfeeb9d8f2a6\"",
   "last_modified": "Wed, 07 Aug 2024 18:51:03 GMT"
  },
  "https://blog.cloudera.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
-  "etag": "W/\"16cb9-6636ac8770f6e-gzip\"",
-  "last_modified": "Fri, 25 Dec 2026 00:55:41 GMT"
+  "etag": "\"16cb9-6637e3b3a2677-gzip\"",
+  "last_modified": "Sat, 26 Dec 2026 00:07:50 GMT"
  },
  "https://blog.cloudflare.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "last_modified": "Wed, 28 Oct 2026 09:17:48 GMT"
  },
  "https://blog.codeship.com/blog/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "last_modified": "Wed, 23 Dec 2026 19:45:28 GMT"
  },
  "https://www.confluent.io/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
-  "etag": "W/\"1c4fb0cf7532dde69326f3df16b67cb7-ssl\""
+  "etag": "W/\"c16e065660b89206a275009b07243f08-ssl\""
  },
  "https://medium.com/feed/criteo-engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0
  },
  "https://cloud.blog.csc.fi/feeds/posts/default": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"e125d47e986c368522c11e0204dc1cc3c8ce899f73aca5c686c150e91c539386\"",
   "last_modified": "Fri, 13 Feb 2026 11:03:10 GMT"
  },
  "http://engineering.curalate.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
   "etag": "W/\"5cefe830-40859\"",
   "last_modified": "Thu, 30 May 2019 14:26:56 GMT"
  },
  "https://www.databricks.com/feed": {
-  "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "last_status": 200,
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
-  "etag": "W/\"d0190fcd552347978bfb9f7fbf073456\"",
-  "last_modified": "Wed, 23 Dec 2026 20:01:05 GMT"
+  "etag": "W/\"aac6ce9f69e742bcf750d7ea5272268c\"",
+  "last_modified": "Fri, 25 Dec 2026 01:17:54 GMT"
  },
  "https://discord.com/blog/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:53+00:00",
   "fail_count": 0,
-  "last_modified": "Tue, 22 Dec 2026 18:50:58 GMT"
+  "last_modified": "Tue, 22 Dec 2026 18:26:27 GMT"
  },
  "https://www.docker.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "\"9364c6770849e073194f318b29f3910a\"",
   "last_modified": "Wed, 23 Dec 2026 16:23:38 GMT"
  },
  "https://getaround.tech/feed.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
-  "etag": "W/\"da938509047050c97fae6c519f9a91f3\""
+  "etag": "W/\"8659e1546588c1465750bf249e2ba1a7\""
  },
  "https://dropbox.tech/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://www.ebayinc.com/stories/news/rss/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:21+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "\"0516702ef5c7a24836648a2c9f91ec92-gzip\"",
   "last_modified": "Sat, 19 Dec 2026 02:05:59 GMT"
  },
  "https://medium.com/feed/unexpected-token": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://webuild.envato.com/blog/rss.xml": {
@@ -257,143 +257,143 @@
  },
  "https://www.erlang-solutions.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "\"c1a9474999dc217bb3872d9b17b72dd5\"",
   "last_modified": "Tue, 10 Nov 2026 14:46:49 GMT"
  },
  "https://evilmartians.com/chronicles.atom": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
-  "etag": "W/\"c83c39c119fa4316f5e35a11155670af-ssl\""
+  "etag": "W/\"21e5e298c1faab769c67c667720bd8b6-ssl\""
  },
  "https://medium.com/feed/expedia-group-tech": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://engineering.fb.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"9837b4f0db6cea9c31005af9fb311c0c\"",
   "last_modified": "Mon, 21 Dec 2026 17:00:22 GMT"
  },
  "https://medium.com/feed/feedzaitech": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://tech.findmypast.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"6ad87da1-230b2\"",
   "last_modified": "Wed, 21 Oct 2026 08:53:53 GMT"
  },
  "http://tech.finn.no/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"5e8d941b-10f413\"",
   "last_modified": "Wed, 08 Apr 2020 09:06:35 GMT"
  },
  "https://code.flickr.net/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"5d0e4737065b60a9891ba983ad0bc7fa\"",
   "last_modified": "Mon, 14 Feb 2022 17:23:51 GMT"
  },
  "https://freeletics.engineering/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"621d082b-4a2d4\"",
   "last_modified": "Mon, 28 Feb 2022 17:36:43 GMT"
  },
  "http://tech.gc.com/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"68f246ee-ce009\"",
   "last_modified": "Fri, 17 Oct 2025 13:38:54 GMT"
  },
  "https://github.blog/engineering/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
   "last_modified": "Mon, 30 Nov 2026 23:06:03 GMT"
  },
  "https://github.blog/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
   "last_modified": "Mon, 30 Nov 2026 23:06:03 GMT"
  },
  "https://gocardless.com/content-platform/rss/resources.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"1c8bde-1a2883fcf88\"",
   "last_modified": "Fri, 18 Dec 2026 08:23:33 GMT"
  },
  "https://www.gosquared.com/blog/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "\"324377b7261cc3a4beb1611901edd124\"",
   "last_modified": "Wed, 11 Mar 2026 15:47:53 GMT",
   "last_error": "ReadTimeout"
  },
  "http://engineering.grab.com/feed.xml": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"6b2c8987-36d21\"",
   "last_modified": "Thu, 24 Dec 2026 02:55:03 GMT"
  },
  "https://lambda.blinkit.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/groupon-eng": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://www.theguardian.com/info/developer-blog/rss": {
   "last_status": 403,
-  "checked_at": "2026-12-19T00:03:38+00:00",
-  "fail_count": 6,
+  "checked_at": "2026-12-26T00:49:54+00:00",
+  "fail_count": 7,
   "etag": "W/\"hash-4666839307156949956\""
  },
  "http://engineering.hackerearth.com/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"67d9082f-1256bc\"",
   "last_modified": "Tue, 18 Mar 2025 05:44:15 GMT"
  },
  "https://www.haptik.ai/tech/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:22+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"8ff16109a6f1b4634f8ccec93f4354de\"",
   "last_modified": "Thu, 15 Oct 2026 08:03:47 GMT"
  },
  "https://medium.com/feed/harrys-engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://hashrocket.com/blog.rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"c746ccf6eb9a4b9b011ebf3e1f21e127\"",
   "last_modified": "Sat, 14 Mar 2026 14:07:48 GMT",
@@ -401,229 +401,229 @@
  },
  "https://medium.com/feed/helpshift-engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://blog.heroku.com/engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/hootsuite-engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://www.hostinger.com/blog/feed": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"c2ad2e4b23e3efa533cdd61a625a4bc5-gzip\"",
   "last_modified": "Thu, 24 Dec 2026 15:05:47 GMT"
  },
  "https://medium.com/feed/engineering-housing": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0
  },
  "https://product.hubspot.com/blog/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:54+00:00",
   "fail_count": 0,
   "etag": "W/\"a058011ec76b9699693012809eaefdb8\"",
   "last_modified": "Thu, 19 Nov 2026 00:10:15 GMT"
  },
  "https://engineering.indeedblog.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"de69b1bf7b48ebac4cfb6b7739dc89bc\"",
   "last_modified": "Wed, 12 Aug 2026 00:29:34 GMT"
  },
  "https://tech.instacart.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://blogs.janestreet.com/feed.xml": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"6b2d4b91-1272c\"",
   "last_modified": "Thu, 24 Dec 2026 16:42:57 GMT"
  },
  "https://medium.com/feed/jobteaser-dev-team": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "http://engineering.khanacademy.org/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"5f15cc8a-50ff\"",
   "last_modified": "Mon, 20 Jul 2020 16:55:38 GMT"
  },
  "https://devblog.kogan.com/blog?format=rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"4bd6530ee8c16c7a8cc156a330d61899\""
  },
  "https://engineering.linecorp.com/en/blog": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"05603d7aebb178c2be9edb448429f766\"",
   "last_modified": "Fri, 30 Oct 2026 04:21:47 GMT"
  },
  "https://eng.localytics.com/rss/": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"2b8b6-hifeGPbL8GLjKk0tYVf7GLnIp98\""
  },
  "https://eng.lyft.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://www.maptiler.com/news/feed/posts.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"2519b-1a28a231648\"",
   "last_modified": "Fri, 18 Dec 2026 17:11:25 GMT"
  },
  "https://medium.engineering/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://d2iq.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
-  "etag": "\"48c68-6636abe166466-gzip\"",
-  "last_modified": "Fri, 25 Dec 2026 00:52:47 GMT"
+  "etag": "\"48c59-6637c5331c292-gzip\"",
+  "last_modified": "Fri, 25 Dec 2026 21:51:23 GMT"
  },
  "https://devblogs.microsoft.com/python/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:23+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"0fd707850c431dce51a3ca3bc3937db8\"",
   "last_modified": "Tue, 22 Dec 2026 22:31:05 GMT"
  },
  "https://blog.moove-it.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://hacks.mozilla.org/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"96c4593ca1f564757a09b63a9c563900\"",
   "last_modified": "Mon, 24 Aug 2026 15:50:35 GMT"
  },
  "https://planet.mozilla.org/releng/atom.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
-  "etag": "W/\"cc7397c0e3ee93407d9660000ecdb695-ssl\""
+  "etag": "W/\"c8e06e65ca0b0fd5247448d46afec768-ssl\""
  },
  "https://netflixtechblog.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://open.nytimes.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://engblog.nextdoor.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://nordicapis.com/feed/": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"630fac784c581302e6a096c7d05575d4\"",
   "last_modified": "Thu, 24 Dec 2026 08:00:00 GMT"
  },
  "https://www.novoda.com/blog/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"7327f24d81d383f5192c171c5365d86b\"",
   "last_modified": "Mon, 02 Nov 2026 09:38:54 GMT"
  },
  "https://blog.apps.npr.org/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"6af0b520-11be64\"",
   "last_modified": "Sun, 08 Nov 2026 17:45:04 GMT"
  },
  "https://blogs.nvidia.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"e3eec9554d43ee1c86de6ecf2eb9b926-gzip\"",
   "last_modified": "Thu, 17 Dec 2026 22:11:16 GMT"
  },
  "https://blog.octo.com/feed": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"441d83f5cd145cc2d5f12d68fb56ff0a\"",
   "last_modified": "Thu, 24 Dec 2026 08:26:59 GMT"
  },
  "https://developer.okta.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "W/\"2c49067c9f43cdc99fa58ea6a01d665f\"",
   "last_modified": "Mon, 21 Dec 2026 15:17:37 GMT"
  },
  "https://tech.olx.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://umbrella.cisco.com/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:24+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "etag": "\"56d2be672ed88f17256018fa6c4fbd66\"",
   "last_modified": "Tue, 06 Oct 2026 16:31:48 GMT"
  },
  "https://blog.palantir.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/building-panorama-education": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/paypal-tech": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/@Pinterest_Engineering": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0
  },
  "https://planetscale.com/blog/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"93c70-XFvsBQdmkVji4Up5EfgR28c-T_I\""
  },
@@ -634,24 +634,24 @@
  },
  "https://postmarkapp.com/blog/feed.atom": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://www.pubnub.com/feed/blog/": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:55+00:00",
   "fail_count": 0,
   "last_modified": "Thu, 24 Dec 2026 11:05:12 GMT"
  },
  "https://www.rea-group.com/category/tech/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "last_modified": "Tue, 22 Dec 2026 04:08:06 GMT"
  },
  "http://engineering.remind.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"65fe0f34-326eb\"",
   "last_modified": "Fri, 22 Mar 2024 23:07:32 GMT"
@@ -670,42 +670,42 @@
  },
  "https://www.rosehosting.com/blog/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"92ceb2496dc44036f0abb9694d8807d1\"",
   "last_modified": "Mon, 30 Nov 2026 18:30:00 GMT"
  },
  "https://blog.sensible.io/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"5dfc677606bce3ff2b59b70a071352ed\"",
   "last_modified": "Wed, 11 Apr 2018 23:23:36 GMT"
  },
  "https://www.serverless.com/blog/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://www.sharethis.com/platform/social-feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:25+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://shopify.engineering/blog.atom": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
-  "last_modified": "Fri, 25 Dec 2026 01:00:03 GMT"
+  "last_modified": "Sat, 26 Dec 2026 00:00:05 GMT"
  },
  "https://sitepoint.com/sitepoint.rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://sbg.technology/feed.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/@SkyscannerEng": {
@@ -715,53 +715,53 @@
  },
  "https://slack.engineering/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"6d6531d50059308508443f31b2e6a328\"",
   "last_modified": "Wed, 09 Dec 2026 21:26:28 GMT"
  },
  "https://tech.small-improvements.com/rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"d23fc46e5aafcd8ef1e36a559457f417\"",
   "last_modified": "Tue, 12 May 2026 13:59:59 GMT"
  },
  "https://soshace.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "last_modified": "Tue, 08 Sep 2026 19:26:12 GMT"
  },
  "https://developers.soundcloud.com/blog/blog.rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"6ac70d85-318103\"",
   "last_modified": "Thu, 08 Oct 2026 03:27:01 GMT"
  },
  "https://engineering.atspotify.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://corner.squareup.com/blog/rss.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "last_modified": "Thu, 26 Jun 2025 19:37:04 GMT"
  },
  "https://engineering.squarespace.com/blog?format=rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"8a57130222413705aca080fdc5b8bc64\""
  },
  "https://stackoverflow.blog/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
-  "etag": "W/\"53029b46e75693c8da85bb83b86a5d23-ssl\""
+  "etag": "W/\"5e2b00c013fa336a66cd842433be97b3-ssl\""
  },
  "https://stackshare.io/featured-posts.atom": {
   "last_status": 429,
@@ -769,8 +769,8 @@
   "fail_count": 11
  },
  "https://multithreaded.stitchfix.com/feed.xml": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0,
   "etag": "W/\"3920bc7d343babb0359bbf3f2fa43bc2\"",
   "last_modified": "Thu, 12 Jun 2025 19:16:38 GMT"
@@ -782,17 +782,17 @@
  },
  "https://stripe.com/blog/feed.rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:56+00:00",
   "fail_count": 0
  },
  "https://www.surveymonkey.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://target.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"5ceeb89c-31b19\"",
   "last_modified": "Wed, 29 May 2019 16:51:40 GMT"
@@ -804,16 +804,16 @@
  },
  "http://techblog.thescore.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"121dc339331d4ff7981aa3acf0dec37b-ssl\""
  },
  "https://feeds.feedburner.com/GiantRobotsSmashingIntoOtherGiantRobots": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
-  "etag": "\"6b2dbbde-772f\"",
-  "last_modified": "Fri, 25 Dec 2026 00:42:06 GMT"
+  "etag": "\"6b2f0d74-772f\"",
+  "last_modified": "Sat, 26 Dec 2026 00:42:28 GMT"
  },
  "https://medium.com/feed/thumbtack-engineering": {
   "last_status": 429,
@@ -822,7 +822,7 @@
  },
  "https://www.timescale.com/blog/rss/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"6ddc58e04a58dbdb3f2d9523990ef071\""
  },
@@ -833,7 +833,7 @@
  },
  "https://www.toptal.com/blog.rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"26f095fe09f6b2d6f845b5bd7535ada1\""
  },
@@ -844,7 +844,7 @@
  },
  "http://tech.trivago.com/rss.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:26+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"a3877e8ee15bf057b1408c7f6819e141-ssl\""
  },
@@ -855,19 +855,19 @@
  },
  "https://engineering.tumblr.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://www.twilio.com/blog/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
-  "etag": "\"6006-66361597c582e-gzip\"",
-  "last_modified": "Thu, 24 Dec 2026 13:40:24 GMT"
+  "etag": "\"6006-6637899003f52-gzip\"",
+  "last_modified": "Fri, 25 Dec 2026 17:24:34 GMT"
  },
  "https://vinted.engineering//atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"6b28eb28-23489\"",
   "last_modified": "Mon, 21 Dec 2026 09:02:32 GMT"
@@ -879,12 +879,12 @@
  },
  "https://www.aboutwayfair.com/careers/tech-blog.rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://eng.wealthfront.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"3f4281ffa9a73ccc735bdc93396a77d2\"",
   "last_modified": "Mon, 23 Nov 2026 20:43:30 GMT"
@@ -896,7 +896,7 @@
  },
  "http://engineering.wingify.com/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"bf27187fe389fc8a98b371e138f88551-ssl\""
  },
@@ -907,7 +907,7 @@
  },
  "https://yahooeng.tumblr.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/yammer-engineering": {
@@ -933,20 +933,20 @@
  },
  "https://blog.aliencube.org/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "W/\"67a5a3ba-1c4a8\"",
   "last_modified": "Fri, 07 Feb 2025 06:10:02 GMT"
  },
  "https://aws.amazon.com/ko/blogs/korea/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "last_modified": "Fri, 18 Dec 2026 04:23:13 GMT"
  },
  "https://brunch.co.kr/rss/@@b60s": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/ctc-mzc": {
@@ -956,23 +956,23 @@
  },
  "https://blog.cloudflare.com/ko-kr/rss/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "last_modified": "Tue, 27 Oct 2026 19:27:28 GMT"
  },
  "https://code-200.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://deviantcj.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0
  },
  "http://www.devpools.kr/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"6b2c6991-139667\"",
   "last_modified": "Thu, 24 Dec 2026 00:38:41 GMT"
@@ -984,7 +984,7 @@
  },
  "https://www.elastic.co/kr/blog/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/encored-technologies-engineering-data-science": {
@@ -994,46 +994,46 @@
  },
  "http://feeds.feedburner.com/geeknews-feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
-  "last_modified": "Fri, 25 Dec 2026 00:30:24 GMT"
+  "last_modified": "Sat, 26 Dec 2026 00:33:30 GMT"
  },
  "https://tech.finset.io/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"632c09df-3304e\"",
   "last_modified": "Thu, 22 Sep 2022 07:08:15 GMT"
  },
  "http://feeds.feedburner.com/GoogleDevelopersKorea": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:27+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "last_modified": "Sun, 20 Dec 2026 00:33:35 GMT"
  },
  "https://gsretail.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://dev.gmarket.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://blog.jetbrains.com/kr/feed/": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "\"614c2a10a03b0b4ce1e5b44f027b5d85\"",
   "last_modified": "Thu, 24 Dec 2026 09:00:05 GMT"
  },
  "https://kldp.org/blog/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0,
-  "etag": "\"1798158133-1\"",
-  "last_modified": "Fri, 25 Dec 2026 00:22:13 GMT"
+  "etag": "\"1798244389-1\"",
+  "last_modified": "Sat, 26 Dec 2026 00:19:49 GMT"
  },
  "https://kofearticle.substack.com/feed": {
   "last_status": 403,
@@ -1043,62 +1043,62 @@
  },
  "http://kotlin.kr/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"58b8da50-8f7b\"",
   "last_modified": "Fri, 03 Mar 2017 02:52:00 GMT"
  },
  "https://blog.lgcns.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://makinarocks.github.io/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"67ea6986-49dd0\"",
   "last_modified": "Mon, 31 Mar 2025 10:08:06 GMT"
  },
  "https://mclearninglab.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0
  },
  "http://hacks.mozilla.or.kr/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0,
   "etag": "\"44ec8d0f9c7b48b83906c51ea0903a57-gzip\"",
   "last_modified": "Wed, 26 Jun 2024 23:38:23 GMT"
  },
  "https://d2.naver.com/d2.atom": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0
  },
  "https://tech.cloud.nongshim.co.kr/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0,
   "etag": "\"16ae6602dcc0a14cad9d5af756ac33d6-gzip\"",
   "last_modified": "Wed, 23 Dec 2026 01:45:28 GMT"
  },
  "https://nginxstore.com/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:57+00:00",
   "fail_count": 0,
   "etag": "W/\"806b5a1f9985ec8d6459bfdb13d9c752\"",
   "last_modified": "Mon, 21 Dec 2026 00:00:00 GMT"
  },
  "https://meetup.toast.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "https://ui.toast.com/rss.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:28+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0,
   "etag": "W/\"6838218b-34c07\"",
   "last_modified": "Thu, 29 May 2025 08:57:47 GMT"
@@ -1110,14 +1110,14 @@
  },
  "http://www.popit.kr/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "last_modified": "Wed, 23 Sep 2026 05:44:53 GMT",
-  "etag": "W/\"eba1b-8syVW5jgFs+7gyPEL9W+/yRT/Ew\""
+  "etag": "W/\"eba1b-Pup6ciBG29ofTO3veqDdbPbmzDU\""
  },
  "https://rss.mgmt.quotalab.com/tech.rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0,
   "etag": "W/\"70fadff53f4853f9fa817d28050254ea\"",
   "last_modified": "Thu, 03 Aug 2023 02:25:41 GMT"
@@ -1129,40 +1129,40 @@
  },
  "https://www.samsungsds.com/kr/insights/insight_ko_rss.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:58+00:00",
   "fail_count": 0,
   "etag": "\"617d37b-ee8dc-6631ee2f2de00\"",
   "last_modified": "Mon, 21 Dec 2026 06:22:48 GMT"
  },
  "https://techblog.samsung.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "http://securityfactory.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "http://blog.rss.naver.com/skelterlabs.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0
  },
  "http://feeds.feedburner.com/skpreadme?format=xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "last_modified": "Thu, 1 Jan 1970 00:00:00 GMT"
  },
  "https://studyc.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0
  },
  "https://spoqa.github.io/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"6af682c4-1b7347\"",
   "last_modified": "Fri, 13 Nov 2026 03:23:48 GMT"
@@ -1174,7 +1174,7 @@
  },
  "https://tech.trenbe.com/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:29+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"6581194b-6778c\"",
   "last_modified": "Tue, 19 Dec 2023 04:17:15 GMT"
@@ -1186,12 +1186,12 @@
  },
  "https://www.unrealengine.com/ko/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0
  },
  "http://engineering.vcnc.co.kr/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "\"lmtezyk1v1bsj\""
  },
@@ -1202,7 +1202,7 @@
  },
  "https://www.vw-lab.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/watcha": {
@@ -1218,46 +1218,46 @@
  },
  "https://rss.blog.naver.com/codingdaddy.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0
  },
  "https://zuminternet.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"6530e070-10eea\"",
   "last_modified": "Thu, 19 Oct 2023 07:53:20 GMT"
  },
  "https://library.gabia.com/feed": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "\"e07e1792e964d6266d794b72a4cc2f1d\"",
   "last_modified": "Thu, 24 Dec 2026 07:54:44 GMT"
  },
  "http://feeds.feedburner.com/gamedevforever?format=xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "last_modified": "Mon, 1 Apr 2024 01:12:42 GMT"
  },
  "https://tech.gluesys.com/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"6af2adc9-6522c\"",
   "last_modified": "Tue, 10 Nov 2026 05:38:17 GMT"
  },
  "https://blog.nerdfactory.ai/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"660cb367-e1d7d\"",
   "last_modified": "Wed, 03 Apr 2024 01:39:51 GMT"
  },
  "https://rss.blog.naver.com/n_cloudplatform.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/naver-place-dev": {
@@ -1266,40 +1266,40 @@
   "fail_count": 8
  },
  "https://www.nextree.io/rss/": {
-  "last_status": 200,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "last_status": 304,
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"8e962-6OFBI1I4sh7Mq7IXo5Fgl7woncQ\""
  },
  "https://netmarble.engineering/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "W/\"c5371083a96782eeb45f46caef70796d\"",
   "last_modified": "Wed, 10 Jun 2026 08:11:46 GMT"
  },
  "https://theprogrammertells.blogspot.com/feeds/posts/default?alt=rss": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "W/\"5d3fe368305946089e501f2854d9c7df1e2f8353a32af80bdc05050744b9180b\"",
   "last_modified": "Mon, 02 Sep 2024 06:52:36 GMT"
  },
  "https://rss.blog.naver.com/comkang4.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0
  },
  "https://danawalab.github.io/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:30+00:00",
+  "checked_at": "2026-12-26T00:49:59+00:00",
   "fail_count": 0,
   "etag": "W/\"68907276-261ec\"",
   "last_modified": "Mon, 04 Aug 2025 08:42:30 GMT"
  },
  "http://techblog.daliworks.net/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "W/\"559b6768-165d6\"",
   "last_modified": "Tue, 07 Jul 2015 05:45:12 GMT"
@@ -1331,54 +1331,54 @@
  },
  "https://brunch.co.kr/rss/@@34u4": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "https://dealicious-inc.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "etag": "W/\"651ecd49-5606f\"",
   "last_modified": "Thu, 05 Oct 2023 14:50:49 GMT"
  },
  "https://rss.blog.naver.com/laonple.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0
  },
  "https://techblog.lycorp.co.jp/ko/feed/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"2f67fca70332ae6cf3e3116dbdf8a5df\"",
   "last_modified": "Wed, 23 Dec 2026 05:34:06 GMT"
  },
  "https://blog.linewalks.com/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "last_modified": "Sun, 05 Apr 2026 03:57:17 GMT"
  },
  "https://ossonazure.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "https://blog.rocketpunch.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"f87661c690799ee5c93152eb7d4e3140\"",
   "last_modified": "Tue, 01 Dec 2026 05:05:52 GMT"
  },
  "https://rss.blog.naver.com/rebehayan.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0
  },
  "http://feeds.feedburner.com/imaso": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:31+00:00",
+  "checked_at": "2026-12-26T00:50:00+00:00",
   "fail_count": 0,
   "last_modified": "Tue, 15 Dec 2026 12:19:18 GMT"
  },
@@ -1389,12 +1389,12 @@
  },
  "http://www.makered.or.kr/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0
  },
  "https://brunch.co.kr/rss/@@5fXt": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/modulabs": {
@@ -1404,22 +1404,22 @@
  },
  "https://brunch.co.kr/rss/@@c7um": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "http://blog.moramcnt.com/?feed=rss2": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0,
   "etag": "\"a721286788d7923faa67d9e3c13fdac4-gzip\"",
   "last_modified": "Wed, 13 Nov 2024 06:32:01 GMT"
  },
  "https://musma.github.io/feed.xml": {
-  "last_status": 304,
-  "checked_at": "2026-12-25T01:01:32+00:00",
+  "last_status": 200,
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
-  "etag": "W/\"65dbdb94-6f403\"",
-  "last_modified": "Mon, 26 Feb 2024 00:30:12 GMT"
+  "etag": "W/\"65dbdb93-6f403\"",
+  "last_modified": "Mon, 26 Feb 2024 00:30:11 GMT"
  },
  "https://medium.com/feed/mildang": {
   "last_status": 429,
@@ -1428,17 +1428,17 @@
  },
  "http://boxnwhis.kr/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"688f568e-96c0c\"",
   "last_modified": "Sun, 03 Aug 2025 12:31:10 GMT"
  },
  "https://blog.banksalad.com/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"67a29fcc154efc134bedf6516503194f\"",
-  "last_modified": "Fri, 25 Dec 2026 01:01:32 GMT"
+  "last_modified": "Sat, 26 Dec 2026 00:50:01 GMT"
  },
  "https://medium.com/feed/bunjang-tech-blog": {
   "last_status": 429,
@@ -1447,31 +1447,31 @@
  },
  "https://brunch.co.kr/rss/@@30Rl": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "https://www.blocko.io/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0,
   "etag": "\"c6d8b71b15871b67bff2b469647a7a56\"",
   "last_modified": "Tue, 22 Sep 2026 02:41:18 GMT"
  },
  "https://saramin.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"69cb9565-6d79f\"",
   "last_modified": "Tue, 31 Mar 2026 09:35:33 GMT"
  },
  "https://cyberx.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "http://feeds.feedburner.com/comblog": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "last_modified": "Mon, 14 Dec 2026 11:09:02 GMT"
  },
@@ -1482,37 +1482,37 @@
  },
  "https://brunch.co.kr/rss/@@63JW": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://rss.blog.naver.com/saltluxmarketing.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "https://startlink.blog/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0,
-  "last_modified": "Fri, 25 Dec 2026 01:01:33 GMT"
+  "last_modified": "Sat, 26 Dec 2026 00:50:02 GMT"
  },
  "https://blog.stibee.com/feed": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:01+00:00",
   "fail_count": 0,
   "etag": "W/\"93fb6-E7Vdl2OFl580nCxGxwWe4snVN+4\""
  },
  "https://rss.blog.naver.com/spartacoding.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0
  },
  "http://slownews.kr/category/tech/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0,
-  "etag": "W/\"473c2162a9ba40fb6c5199db3ecfbc6c\"",
-  "last_modified": "Thu, 24 Dec 2026 23:57:16 GMT"
+  "etag": "W/\"445aca148d550dc5be49ea9bacccb15b\"",
+  "last_modified": "Fri, 25 Dec 2026 06:47:12 GMT"
  },
  "https://medium.com/feed/@slid": {
   "last_status": 429,
@@ -1521,7 +1521,7 @@
  },
  "https://gblogs.cisco.com/kr/feed/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0,
   "etag": "\"b88fb017349cf721571eeb9916fe785a\"",
   "last_modified": "Fri, 11 Dec 2026 02:51:55 GMT",
@@ -1529,7 +1529,7 @@
  },
  "https://cntechsystems.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/athenaslab": {
@@ -1539,14 +1539,14 @@
  },
  "https://devahea.github.io/atom.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:33+00:00",
+  "checked_at": "2026-12-26T00:50:02+00:00",
   "fail_count": 0,
   "etag": "W/\"5da2b4b8-53fa\"",
   "last_modified": "Sun, 13 Oct 2019 05:23:04 GMT"
  },
  "https://rss.blog.naver.com/educoding.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/stclab-tech-blog": {
@@ -1556,34 +1556,34 @@
  },
  "https://rss.blog.naver.com/skaibril.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:34+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "https://raw.githubusercontent.com/ab180/engineering-base/master/feed-ab180.rss": {
   "last_status": 404,
-  "checked_at": "2026-12-19T00:03:47+00:00",
-  "fail_count": 10,
+  "checked_at": "2026-12-26T00:50:02+00:00",
+  "fail_count": 11,
   "etag": "W/\"3d1df5134fc02852c5e862cc69d7776ea77032e9fccd0916d72ab91d1aaa8923\""
  },
  "https://feeds.feedburner.com/acornpub": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0,
   "last_modified": "Thu, 1 Jan 1970 00:00:00 GMT"
  },
  "http://blog.embian.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://blog.doctor-cha.com/_feather/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0
  },
  "https://tech.osci.kr/rss/": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
   "etag": "W/\"317ac85ee42bc67127264b3cc0e8bab5\"",
   "last_modified": "Wed, 23 Dec 2026 04:57:42 GMT"
@@ -1597,7 +1597,7 @@
  },
  "https://blog.ubuntu-kr.org/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0,
   "etag": "W/\"687fc498-6335\"",
   "last_modified": "Tue, 22 Jul 2025 17:04:24 GMT"
@@ -1629,28 +1629,28 @@
  },
  "http://blog.weirdx.io/feed/": {
   "last_status": 403,
-  "checked_at": "2026-12-25T01:01:35+00:00",
-  "fail_count": 2,
+  "checked_at": "2026-12-26T00:50:03+00:00",
+  "fail_count": 3,
   "etag": "W/\"0463c6270190d53d1e1ba20957fb3dd9\"",
   "last_modified": "Tue, 30 Jul 2024 07:31:47 GMT"
  },
  "https://blog.alyac.co.kr/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:38+00:00",
+  "checked_at": "2026-12-26T00:50:06+00:00",
   "fail_count": 0
  },
  "https://blog.est.ai/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:35+00:00",
+  "checked_at": "2026-12-26T00:50:03+00:00",
   "fail_count": 0,
   "etag": "W/\"64102143-4f78\"",
   "last_modified": "Tue, 14 Mar 2023 07:24:51 GMT"
  },
  "http://blog.insightbook.co.kr/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
-  "last_modified": "Thu, 24 Dec 2026 02:42:05 GMT"
+  "last_modified": "Thu, 24 Dec 2026 03:46:57 GMT"
  },
  "https://v2.velog.io/rss/medistream": {
   "last_status": 200,
@@ -1665,50 +1665,50 @@
  },
  "https://rss.blog.naver.com/infobaksa.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://jennifersoft.com/ko/category/blog/tech/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
   "etag": "\"e551eec7f26f09854ac3527e3677e10a-gzip\"",
   "last_modified": "Tue, 22 Dec 2026 05:38:24 GMT"
  },
  "http://jinson.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://blog.zarathu.com/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
   "etag": "W/\"816dbd5da1b65d16ff8d5455822bf92f-ssl\""
  },
  "https://tech.kakao.com/feed/": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://tech.kakaoenterprise.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://devblog.kakaostyle.com/ko/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0,
   "etag": "W/\"0ad1af244065926ffba2dfd4b4b452fb\"",
   "last_modified": "Mon, 31 Aug 2026 06:52:08 GMT"
  },
  "https://tech.kakaopay.com/rss.xml": {
-  "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "last_status": 200,
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
-  "etag": "W/\"6b21d9da-2841\"",
-  "last_modified": "Wed, 16 Dec 2026 00:22:50 GMT"
+  "etag": "W/\"6b21d9d9-2841\"",
+  "last_modified": "Wed, 16 Dec 2026 00:22:49 GMT"
  },
  "https://medium.com/feed/code-states": {
   "last_status": 429,
@@ -1717,24 +1717,24 @@
  },
  "https://rss.blog.naver.com/codeitofficial.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://rss.blog.naver.com/codinggenius.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0
  },
  "https://developer.comento.kr/rss.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0,
   "etag": "W/\"218c1ec2ffa06b9dd3451446cd05611f\"",
   "last_modified": "Wed, 28 Oct 2026 06:25:46 GMT"
  },
  "https://rss.blog.naver.com/collabee.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/coupang-engineering": {
@@ -1744,7 +1744,7 @@
  },
  "https://rss.blog.naver.com/qualcommkr.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://v2.velog.io/rss/qroffle": {
@@ -1755,9 +1755,9 @@
  },
  "https://www.cubrid.com/blog/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:39+00:00",
+  "checked_at": "2026-12-26T00:50:06+00:00",
   "fail_count": 0,
-  "last_modified": "Fri, 25 Dec 2026 01:01:37 GMT"
+  "last_modified": "Sat, 26 Dec 2026 00:50:05 GMT"
  },
  "https://medium.com/feed/kmong": {
   "last_status": 429,
@@ -1771,26 +1771,26 @@
  },
  "http://techneedle.com/feed": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:38+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0,
   "etag": "\"e1545c3da9caec1a46ffa809d88e55aa-gzip\"",
   "last_modified": "Thu, 03 Sep 2026 00:08:47 GMT"
  },
  "https://toss.tech/rss.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:39+00:00",
+  "checked_at": "2026-12-26T00:50:07+00:00",
   "fail_count": 0
  },
  "https://tosslab.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:36+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
   "etag": "W/\"60f934f5-35a5f\"",
   "last_modified": "Thu, 22 Jul 2021 09:05:57 GMT"
  },
  "https://rss.blog.naver.com/tmondev.xml": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0
  },
  "https://medium.com/feed/@pfdev": {
@@ -1800,7 +1800,7 @@
  },
  "https://snack.planetarium.dev/kor/index.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:04+00:00",
   "fail_count": 0,
   "etag": "W/\"67fe0c1e-4a8ad\"",
   "last_modified": "Tue, 15 Apr 2025 07:34:54 GMT"
@@ -1812,19 +1812,19 @@
  },
  "https://team-platform.tistory.com/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:39+00:00",
+  "checked_at": "2026-12-26T00:50:06+00:00",
   "fail_count": 0
  },
  "https://hamonikr.org/rss": {
   "last_status": 200,
-  "checked_at": "2026-12-25T01:01:52+00:00",
-  "fail_count": 1,
+  "checked_at": "2026-12-26T00:50:19+00:00",
+  "fail_count": 2,
   "last_modified": "Thu, 24 Dec 2026 01:05:35 GMT",
   "last_error": "ReadTimeout"
  },
  "https://hyperconnect.github.io/feed.xml": {
   "last_status": 304,
-  "checked_at": "2026-12-25T01:01:37+00:00",
+  "checked_at": "2026-12-26T00:50:05+00:00",
   "fail_count": 0,
   "etag": "W/\"6b2a3207-5beb2\"",
   "last_modified": "Tue, 22 Dec 2026 08:17:11 GMT"
